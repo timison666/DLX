@@ -1,0 +1,7 @@
+# Git ignore
+*.png
+*.jpg
+*.jpeg
+*.log
+node_modules/
+.DS_Store
